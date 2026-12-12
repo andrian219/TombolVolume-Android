@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Seminimal mungkin: tanpa membaca isi layar, hanya dua aksi global. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/akses_deskripsi"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.riellabs.tombolvolume.MainActivity" />

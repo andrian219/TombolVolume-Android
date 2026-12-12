@@ -1,0 +1,32 @@
+name: Rilis APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout kode
+        uses: actions/checkout@v4
+
+      - name: Publikasikan APK ke GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Tombol Volume ${{ github.ref_name }}
+          files: release/TombolVolume-${{ github.ref_name }}.apk
+          fail_on_unmatched_files: true
+          body: |
+            Tombol Volume ${{ github.ref_name }}
+
+            - Tombol volume melayang: ketuk untuk panel volume bawaan HP, ketuk dua kali untuk bisu.
+            - Tombol power melayang: ketuk untuk menu daya bawaan HP, ketuk dua kali untuk kunci layar.
+            - Pengaturan warna, kepekatan, ukuran, dan kunci posisi.
+            - Tanpa iklan dan tanpa izin internet.
+
+            Tombol power memerlukan layanan aksesibilitas diaktifkan sekali. Layanan tersebut tidak membaca isi layar.

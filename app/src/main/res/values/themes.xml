@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Token merek Riel Labs: kertas, tinta, merah pena -->
+    <color name="kertas">#F6F1E7</color>
+    <color name="tinta">#1F2430</color>
+    <color name="merah_pena">#BC3B2A</color>
+
+    <style name="TemaTombolVolume" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/kertas</item>
+        <item name="android:statusBarColor">@color/kertas</item>
+        <item name="android:navigationBarColor">@color/kertas</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/merah_pena</item>
+        <item name="android:textColorPrimary">@color/tinta</item>
+    </style>
+</resources>

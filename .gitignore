@@ -1,0 +1,11 @@
+# Hasil rakit dan berkas lokal
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.idsig
+*.keystore
+*.jks
+# APK rilis yang sengaja disimpan untuk dilampirkan workflow
+!release/TombolVolume-v1.1.0.apk
