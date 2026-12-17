@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="Logo Tombol Volume" width="140">
+</p>
+
 # Tombol Volume
 
 <p align="center">
