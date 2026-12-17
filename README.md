@@ -1,5 +1,14 @@
 # Tombol Volume
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-blue.svg" alt="Lisensi MIT"></a>
+  <a href="https://github.com/andrian219/TombolVolume-Android/releases"><img src="https://img.shields.io/github/downloads/andrian219/TombolVolume-Android/total?label=Unduhan" alt="Unduhan"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/andrian219/TombolVolume-Android/releases/latest"><img src="https://img.shields.io/badge/Unduh_APK-Terbaru-1DB954?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Unduh APK terbaru" height="40"></a>
+</p>
+
 Tombol Volume adalah aplikasi Android buatan Riel Labs dengan dua tombol kecil yang melayang di atas aplikasi lain, yaitu tombol volume dan tombol daya. Aplikasi ini tidak menampilkan iklan dan tidak memerlukan izin internet.
 
 ## Fitur
@@ -48,3 +57,7 @@ gradle assembleDebug
 Berkas APK hasil rakitan berada di `app/build/outputs/apk/debug/`. Konfigurasi tanda tangan tetap bersifat opsional dan dibaca dari variabel lingkungan `KEYSTORE_TETAP`, `KEYSTORE_PASSWORD`, dan `KEY_PASSWORD`; berkas keystore tidak disertakan di repositori ini.
 
 Paket aplikasi: `com.riellabs.tombolvolume`
+
+## Lisensi
+
+Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
