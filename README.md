@@ -1,7 +1,7 @@
 # Tombol Volume
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-blue.svg" alt="Lisensi MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-GPL--3.0-blue.svg" alt="Lisensi GPL-3.0"></a>
   <a href="https://github.com/andrian219/TombolVolume-Android/releases"><img src="https://img.shields.io/github/downloads/andrian219/TombolVolume-Android/total?label=Unduhan" alt="Unduhan"></a>
 </p>
 
@@ -60,4 +60,4 @@ Paket aplikasi: `com.riellabs.tombolvolume`
 
 ## Lisensi
 
-Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
+Proyek ini dilisensikan di bawah Lisensi GPL-3.0. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
