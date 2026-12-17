@@ -1,52 +1,43 @@
 # Tombol Volume
 
-Aplikasi Android buatan Riel Labs dengan dua tombol kecil melayang di atas
-aplikasi lain: tombol volume dan tombol power. Tanpa iklan dan tanpa izin
-internet.
+Tombol Volume adalah aplikasi Android buatan Riel Labs dengan dua tombol kecil yang melayang di atas aplikasi lain, yaitu tombol volume dan tombol daya. Aplikasi ini tidak menampilkan iklan dan tidak memerlukan izin internet.
 
 ## Fitur
 
-### Tombol volume
+### Tombol Volume
 
-- Ketuk sekali untuk memunculkan panel volume bawaan HP.
-- Ketuk dua kali untuk membisukan atau mengembalikan suara media
-  (dapat dimatikan di pengaturan).
+- Ketuk satu kali untuk menampilkan panel volume bawaan perangkat.
+- Ketuk dua kali untuk membisukan atau mengembalikan suara media (dapat dinonaktifkan di pengaturan).
 
-### Tombol power
+### Tombol Daya
 
-- Ketuk sekali untuk memunculkan menu daya bawaan HP, sama seperti menahan
-  tombol power fisik. Aplikasi tidak mematikan HP secara langsung; pilihan
-  terakhir tetap dilakukan pengguna pada menu sistem.
+- Ketuk satu kali untuk menampilkan menu daya bawaan perangkat, sama seperti menahan tombol daya fisik. Aplikasi tidak mematikan perangkat secara langsung; pilihan terakhir tetap dilakukan oleh pengguna pada menu sistem.
 - Ketuk dua kali untuk mengunci layar.
 
 ### Pengaturan
 
-- Tampilkan atau sembunyikan tombol volume dan tombol power secara terpisah.
-- Pilih warna tombol.
-- Atur kepekatan (transparansi) dan ukuran tombol; ukuran minimum 28 dp.
-- Kunci posisi tombol agar tidak bergeser.
-- Posisi masing-masing tombol diingat.
+- Menampilkan atau menyembunyikan tombol volume dan tombol daya secara terpisah.
+- Memilih warna tombol.
+- Mengatur kepekatan (transparansi) dan ukuran tombol; ukuran minimum 28 dp.
+- Mengunci posisi tombol agar tidak bergeser.
+- Posisi masing-masing tombol diingat oleh aplikasi.
 - Perubahan warna, kepekatan, dan ukuran langsung berlaku untuk kedua tombol.
 
-## Cara pasang
+## Cara Pemasangan
 
-1. Unduh `TombolVolume-v1.1.0.apk` dari halaman **Releases** repo ini.
-2. Pasang APK tersebut di HP Android 8.0 atau lebih baru.
-3. Buka aplikasi, lalu nyalakan tombol yang ingin dipakai.
-4. Izinkan aplikasi tampil di atas aplikasi lain ketika diminta Android.
+1. Unduh `TombolVolume-v1.1.0.apk` dari halaman **Releases** repositori ini.
+2. Pasang berkas APK tersebut pada perangkat Android 8.0 atau lebih baru.
+3. Buka aplikasi, kemudian aktifkan tombol yang ingin digunakan.
+4. Izinkan aplikasi tampil di atas aplikasi lain ketika diminta oleh Android.
 
-## Izin dan privasi
+## Izin dan Privasi
 
-- **Tampil di atas aplikasi lain**: diperlukan agar tombol dapat melayang di
-  atas aplikasi lain.
-- **Layanan aksesibilitas**: hanya diperlukan untuk tombol power, agar
-  aplikasi dapat meminta Android menampilkan menu daya bawaan dan mengunci
-  layar. Layanan aksesibilitas Tombol Volume tidak membaca isi layar.
-- **Notifikasi dan layanan latar**: dipakai agar tombol tetap tampil selama
-  diaktifkan.
+- **Tampil di atas aplikasi lain**: diperlukan agar tombol dapat melayang di atas aplikasi lain.
+- **Layanan aksesibilitas**: hanya diperlukan untuk tombol daya, agar aplikasi dapat meminta Android menampilkan menu daya bawaan dan mengunci layar. Layanan aksesibilitas Tombol Volume tidak membaca isi layar.
+- **Notifikasi dan layanan latar**: digunakan agar tombol tetap tampil selama diaktifkan.
 - Aplikasi tidak meminta izin internet dan tidak menampilkan iklan.
 
-## Merakit dari sumber
+## Merakit dari Sumber
 
 Kebutuhan: JDK 17, Gradle 8.7, dan Android SDK 34.
 
@@ -54,9 +45,6 @@ Kebutuhan: JDK 17, Gradle 8.7, dan Android SDK 34.
 gradle assembleDebug
 ```
 
-APK hasil rakit berada di `app/build/outputs/apk/debug/`.
-Konfigurasi tanda tangan tetap bersifat opsional dan dibaca dari variabel
-lingkungan `KEYSTORE_TETAP`, `KEYSTORE_PASSWORD`, dan `KEY_PASSWORD`; berkas
-keystore tidak disertakan di repo ini.
+Berkas APK hasil rakitan berada di `app/build/outputs/apk/debug/`. Konfigurasi tanda tangan tetap bersifat opsional dan dibaca dari variabel lingkungan `KEYSTORE_TETAP`, `KEYSTORE_PASSWORD`, dan `KEY_PASSWORD`; berkas keystore tidak disertakan di repositori ini.
 
 Paket aplikasi: `com.riellabs.tombolvolume`
