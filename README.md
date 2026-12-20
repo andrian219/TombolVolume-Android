@@ -1,72 +1,74 @@
+<p align="center"><a href="README.md">English</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
+
 <p align="center">
-  <img src="docs/logo.svg" alt="Logo Tombol Volume" width="140">
+  <img src="docs/logo.svg" alt="Tombol Volume logo" width="140">
 </p>
 
 # Tombol Volume
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-GPL--3.0-blue.svg" alt="Lisensi GPL-3.0"></a>
-  <a href="https://github.com/andrian219/TombolVolume-Android/releases/latest"><img src="https://img.shields.io/github/v/release/andrian219/TombolVolume-Android?label=Versi&amp;color=informational" alt="Versi terbaru"></a>
-  <a href="https://github.com/andrian219/TombolVolume-Android/releases"><img src="https://img.shields.io/github/downloads/andrian219/TombolVolume-Android/total?label=Unduhan" alt="Unduhan"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="GPL-3.0 License"></a>
+  <a href="https://github.com/andrian219/TombolVolume-Android/releases/latest"><img src="https://img.shields.io/github/v/release/andrian219/TombolVolume-Android?label=Version&amp;color=informational" alt="Latest version"></a>
+  <a href="https://github.com/andrian219/TombolVolume-Android/releases"><img src="https://img.shields.io/github/downloads/andrian219/TombolVolume-Android/total?label=Downloads" alt="Downloads"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/andrian219/TombolVolume-Android/releases/latest"><img src="https://img.shields.io/badge/Unduh_APK-Terbaru-1DB954?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Unduh APK terbaru" height="40"></a>
+  <a href="https://github.com/andrian219/TombolVolume-Android/releases/latest"><img src="https://img.shields.io/badge/Download_APK-Latest-1DB954?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download the latest APK" height="40"></a>
 </p>
 
-Tombol Volume adalah aplikasi Android buatan Riel Labs dengan dua tombol kecil yang melayang di atas aplikasi lain, yaitu tombol volume dan tombol daya. Aplikasi ini tidak menampilkan iklan dan tidak memerlukan izin internet.
+Tombol Volume is an Android application by Riel Labs with two small buttons that float above other applications: a volume button and a power button. The application displays no advertisements and requires no internet permission.
 
-## Fitur
+## Features
 
-### Tombol Volume
+### Volume Button
 
-- Ketuk satu kali untuk menampilkan panel volume bawaan perangkat.
-- Ketuk dua kali untuk membisukan atau mengembalikan suara media (dapat dinonaktifkan di pengaturan).
+- Tap once to display the device's built-in volume panel.
+- Tap twice to mute or restore media sound (can be disabled in settings).
 
-### Tombol Daya
+### Power Button
 
-- Ketuk satu kali untuk menampilkan menu daya bawaan perangkat, sama seperti menahan tombol daya fisik. Aplikasi tidak mematikan perangkat secara langsung; pilihan terakhir tetap dilakukan oleh pengguna pada menu sistem.
-- Ketuk dua kali untuk mengunci layar.
+- Tap once to display the device's built-in power menu, the same as holding the physical power button. The application does not turn the device off directly; the final choice remains with the user on the system menu.
+- Tap twice to lock the screen.
 
-### Pengaturan
+### Settings
 
-- Menampilkan atau menyembunyikan tombol volume dan tombol daya secara terpisah.
-- Memilih warna tombol.
-- Mengatur kepekatan (transparansi) dan ukuran tombol; ukuran minimum 28 dp.
-- Mengunci posisi tombol agar tidak bergeser.
-- Posisi masing-masing tombol diingat oleh aplikasi.
-- Perubahan warna, kepekatan, dan ukuran langsung berlaku untuk kedua tombol.
+- Show or hide the volume button and power button separately.
+- Choose the button colour.
+- Adjust button opacity (transparency) and size; the minimum size is 28 dp.
+- Lock the button positions so they do not shift.
+- The position of each button is remembered by the application.
+- Colour, opacity, and size changes apply immediately to both buttons.
 
-## Cara Pemasangan
+## Installation
 
-1. Unduh `TombolVolume-v1.1.0.apk` dari halaman **Releases** repositori ini.
-2. Pasang berkas APK tersebut pada perangkat Android 8.0 atau lebih baru.
-3. Buka aplikasi, kemudian aktifkan tombol yang ingin digunakan.
-4. Izinkan aplikasi tampil di atas aplikasi lain ketika diminta oleh Android.
+1. Download `TombolVolume-v1.1.0.apk` from the **Releases** page of this repository.
+2. Install the APK file on an Android 8.0 or newer device.
+3. Open the application, then enable the buttons you wish to use.
+4. Allow the application to display over other applications when Android asks.
 
-## Izin dan Privasi
+## Permissions and Privacy
 
-- **Tampil di atas aplikasi lain**: diperlukan agar tombol dapat melayang di atas aplikasi lain.
-- **Layanan aksesibilitas**: hanya diperlukan untuk tombol daya, agar aplikasi dapat meminta Android menampilkan menu daya bawaan dan mengunci layar. Layanan aksesibilitas Tombol Volume tidak membaca isi layar.
-- **Notifikasi dan layanan latar**: digunakan agar tombol tetap tampil selama diaktifkan.
-- Aplikasi tidak meminta izin internet dan tidak menampilkan iklan.
+- **Display over other applications**: required so the buttons can float above other applications.
+- **Accessibility service**: required only for the power button, so the application can ask Android to display the built-in power menu and lock the screen. The Tombol Volume accessibility service does not read screen contents.
+- **Notifications and foreground service**: used so the buttons remain displayed while enabled.
+- The application requests no internet permission and displays no advertisements.
 
-## Merakit dari Sumber
+## Building from Source
 
-Kebutuhan: JDK 17, Gradle 8.7, dan Android SDK 34.
+Requirements: JDK 17, Gradle 8.7, and Android SDK 34.
 
 ```bash
 gradle assembleDebug
 ```
 
-Berkas APK hasil rakitan berada di `app/build/outputs/apk/debug/`. Konfigurasi tanda tangan tetap bersifat opsional dan dibaca dari variabel lingkungan `KEYSTORE_TETAP`, `KEYSTORE_PASSWORD`, dan `KEY_PASSWORD`; berkas keystore tidak disertakan di repositori ini.
+The built APK file is located in `app/build/outputs/apk/debug/`. Fixed signing configuration is optional and is read from the environment variables `KEYSTORE_TETAP`, `KEYSTORE_PASSWORD`, and `KEY_PASSWORD`; the keystore file is not included in this repository.
 
-Paket aplikasi: `com.riellabs.tombolvolume`
+Application package: `com.riellabs.tombolvolume`
 
-## Lisensi
+## License
 
-Proyek ini dilisensikan di bawah Lisensi GPL-3.0. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
+This project is licensed under the GPL-3.0 License. See the [LICENSE](LICENSE) file for full details.
 
-## Dukung
+## Support
 
-<p align="center"><a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Dukung_di-Trakteer-BF1E2E?style=for-the-badge" alt="Dukung di Trakteer" height="40"></a></p>
+<p align="center"><a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Support_on-Trakteer-BF1E2E?style=for-the-badge" alt="Support on Trakteer" height="40"></a></p>
