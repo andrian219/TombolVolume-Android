@@ -18,6 +18,16 @@
 
 Tombol Volume is an Android application by Riel Labs with two small buttons that float above other applications: a volume button and a power button. The application displays no advertisements and requires no internet permission.
 
+## App Screenshots
+
+<p align="center">
+  <img src="docs/tampilan-pengaturan.jpg" alt="Tombol Volume settings" width="720">
+</p>
+
+<p align="center">
+  <em>Settings: button colour, opacity, and size.</em>
+</p>
+
 ## Features
 
 ### Volume Button
