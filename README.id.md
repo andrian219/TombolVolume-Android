@@ -18,6 +18,16 @@
 
 Tombol Volume adalah aplikasi Android buatan Riel Labs dengan dua tombol kecil yang melayang di atas aplikasi lain, yaitu tombol volume dan tombol daya. Aplikasi ini tidak menampilkan iklan dan tidak memerlukan izin internet.
 
+## Tampilan Aplikasi
+
+<p align="center">
+  <img src="docs/tampilan-pengaturan.jpg" alt="Pengaturan Tombol Volume" width="720">
+</p>
+
+<p align="center">
+  <em>Pengaturan: warna, kepekatan, dan ukuran tombol.</em>
+</p>
+
 ## Fitur
 
 ### Tombol Volume
