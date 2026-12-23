@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
 
 <p align="center">
-  <img src="docs/logo.svg" alt="Tombol Volume logo" width="140">
+  <img src="docs/logo.png" alt="Tombol Volume logo" width="140">
 </p>
 
 # Tombol Volume
