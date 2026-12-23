@@ -51,7 +51,7 @@ Tombol Volume is an Android application by Riel Labs with two small buttons that
 
 ## Installation
 
-1. Download `TombolVolume-v1.1.0.apk` from the **Releases** page of this repository.
+1. Download `TombolVolume-v2.01.apk` from the **Releases** page of this repository.
 2. Install the APK file on an Android 8.0 or newer device.
 3. Open the application, then enable the buttons you wish to use.
 4. Allow the application to display over other applications when Android asks.
