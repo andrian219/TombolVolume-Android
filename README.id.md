@@ -51,7 +51,7 @@ Tombol Volume adalah aplikasi Android buatan Riel Labs dengan dua tombol kecil y
 
 ## Cara Pemasangan
 
-1. Unduh `TombolVolume-v1.1.0.apk` dari halaman **Releases** repositori ini.
+1. Unduh `TombolVolume-v2.01.apk` dari halaman **Releases** repositori ini.
 2. Pasang berkas APK tersebut pada perangkat Android 8.0 atau lebih baru.
 3. Buka aplikasi, kemudian aktifkan tombol yang ingin digunakan.
 4. Izinkan aplikasi tampil di atas aplikasi lain ketika diminta oleh Android.
